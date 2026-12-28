@@ -115,6 +115,22 @@ language=es
 - **`Windows.Media.Ocr`** — Reconocimiento óptico de caracteres nativo de Windows
 - **[arboard](https://github.com/1Password/arboard)**, **[rfd](https://github.com/PolyMeilex/rfd)** y **[notify-rust](https://github.com/hoodie/notify-rust)** — Portapapeles, diálogos nativos y notificaciones
 
-## Autor
 
-© 2026 Luis — Proyecto personal desarrollado en Rust.
+## Descarga
+
+Elige la opción que prefieras para Windows:
+
+[![Descargar Instalador](https://img.shields.io/badge/Instalador-Snipshot_Setup_v0.1.0-6366F1?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/luisprado89/snipshot/releases/latest/download/Snipshot-Setup-v0.1.0.exe)
+[![Descargar Portable](https://img.shields.io/badge/Portable-snipshot.exe-475569?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/luisprado89/snipshot/releases/latest/download/snipshot.exe)
+
+| Versión | Archivo | ¿Cuál elegir? |
+| :--- | :--- | :--- |
+| **Instalador (Recomendado)** | `Snipshot-Setup-v0.1.0.exe` | Ideal para el día a día. Instala el programa en una carpeta segura del sistema (sin pedir permisos de administrador) para evitar que lo borres por accidente o olvides dónde lo guardaste. Incluye acceso directo en el Menú Inicio, opción de arranque con Windows y desinstalador limpio. |
+| **Portable (Sin instalación)** | `snipshot.exe` | Perfecto si solo quieres probarlo rápido o llevarlo en un USB. Descárgalo, ejecútalo y listo: no instala nada ni toca el registro. *(Solo procura no borrar el archivo si lo usas con frecuencia).* |
+
+> **Nota:** Tras abrir o instalar Snipshot, **no se abrirá ninguna ventana principal**; el programa queda minimizado en la bandeja del sistema (junto al reloj de Windows). Pulsa **`Ctrl + Shift + S`** para realizar tu primera captura.  
+> También puedes ver todas las versiones en la [página de Releases](https://github.com/luisprado89/snipshot/releases).
+> 
+> ## Autor
+
+© 2026 Luis Darwin Prado Cisneros — Proyecto personal desarrollado en Rust.
